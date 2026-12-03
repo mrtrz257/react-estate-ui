@@ -109,10 +109,10 @@ export const SinglePage = () => {
               </div>
           </div>
 
-          <p className="title">Location</p>
+          {/* <p className="title">Location</p>
           <div className="mapContainer">
             <Map items={[singlePostData]}/>
-          </div>
+          </div> */}
           <div className="buttons">
             <button>
               <img src="/chat.png" alt="chat-img" />
